@@ -84,7 +84,7 @@ int main(void) {
             umount2(mnt, MNT_DETACH);                     /* 拔出：立即卸载，未 fsync 的数据会丢 */
         }
     }
-    close(nl); return 0;
+    close(nl); return 0;fhjksdjkfhskd
 }
 
 
